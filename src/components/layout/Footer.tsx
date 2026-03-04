@@ -14,7 +14,7 @@ export const Footer: React.FC = () => {
               <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
                 <Wrench className="w-5 h-5 text-primary-foreground" />
               </div>
-              <span className="text-xl font-display font-bold">QuickBook</span>
+              <span className="text-xl font-display font-bold">Kaarigar</span>
             </Link>
             <p className="text-muted-foreground text-sm">
               Your trusted platform for finding and booking reliable local service providers.
@@ -75,7 +75,7 @@ export const Footer: React.FC = () => {
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Mail className="w-4 h-4" />
-                support@quickbook.pk
+                support@kaarigar.pk
               </li>
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Phone className="w-4 h-4" />
@@ -90,7 +90,7 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="border-t border-muted-foreground/20 mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>© 2024 QuickBook. All rights reserved.</p>
+          <p>© 2024 Kaarigar. All rights reserved.</p>
         </div>
       </div>
     </footer>

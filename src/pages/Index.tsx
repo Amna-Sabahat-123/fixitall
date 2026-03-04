@@ -79,7 +79,7 @@ const Index: React.FC = () => {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"
+                className="bg-transparent border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"
                 onClick={() => navigate('/register')}
               >
                 Become a Provider
@@ -145,7 +145,7 @@ const Index: React.FC = () => {
               viewport={{ once: true }}
               className="text-3xl md:text-4xl font-display font-bold text-foreground mb-4"
             >
-              Why Choose QuickBook?
+              Why Choose Kaarigar?
             </motion.h2>
           </div>
 
@@ -187,7 +187,7 @@ const Index: React.FC = () => {
               Ready to Get Started?
             </h2>
             <p className="text-lg opacity-90 mb-8 max-w-lg mx-auto">
-              Join thousands of satisfied customers who book services through QuickBook every day.
+              Join thousands of satisfied customers who book services through Kaarigar every day.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
@@ -201,7 +201,7 @@ const Index: React.FC = () => {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"
+                className="bg-transparent border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"
                 onClick={() => navigate('/register')}
               >
                 Register as Provider

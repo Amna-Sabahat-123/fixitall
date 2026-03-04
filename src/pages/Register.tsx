@@ -50,7 +50,7 @@ const Register: React.FC = () => {
   const onSubmit = async (data: RegisterFormData) => {
     setLoading(true);
 
-    const { error } = await signUp(data.email, data.password, data.fullName, data.role);
+    const { error, needsEmailConfirmation } = await signUp(data.email, data.password, data.fullName, data.role);
 
     if (error) {
       toast({
@@ -58,12 +58,18 @@ const Register: React.FC = () => {
         description: error.message,
         variant: 'destructive',
       });
+    } else if (needsEmailConfirmation) {
+      toast({
+        title: 'Check Your Email',
+        description: 'We sent a confirmation link to your email. Please verify your email before signing in.',
+      });
+      navigate('/login');
     } else {
       toast({
         title: 'Account Created!',
-        description: 'Welcome to QuickBook. You can now start using the platform.',
+        description: 'Welcome to Kaarigar. You can now start using the platform.',
       });
-      
+
       // Redirect based on role
       if (data.role === 'provider') {
         navigate('/provider-dashboard');
@@ -89,7 +95,7 @@ const Register: React.FC = () => {
                 Create Account
               </h1>
               <p className="text-muted-foreground">
-                Join QuickBook to book or offer services
+                Join Kaarigar to book or offer services
               </p>
             </div>
 

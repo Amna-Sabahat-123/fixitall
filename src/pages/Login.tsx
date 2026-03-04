@@ -42,9 +42,12 @@ const Login: React.FC = () => {
     const { error } = await signIn(data.email, data.password);
 
     if (error) {
+      const isEmailNotConfirmed = error.message.toLowerCase().includes('email not confirmed');
       toast({
-        title: 'Login Failed',
-        description: error.message,
+        title: isEmailNotConfirmed ? 'Email Not Confirmed' : 'Login Failed',
+        description: isEmailNotConfirmed
+          ? 'Please check your inbox and click the confirmation link before signing in.'
+          : error.message,
         variant: 'destructive',
       });
     } else {

@@ -1,4 +1,4 @@
-# QuickBook Connect
+# Kaarigar
 
 A full-stack web application for finding and booking reliable local service providers in Pakistan. Built as a Final Year Project.
 
@@ -6,7 +6,7 @@ A full-stack web application for finding and booking reliable local service prov
 
 ## Overview
 
-QuickBook Connect is a platform that bridges the gap between customers and local service providers. Users can browse services, book appointments, and manage their bookings — while service providers can list their offerings and manage client requests through a dedicated dashboard.
+Kaarigar is a platform that bridges the gap between customers and local service providers. Users can browse services, book appointments, and manage their bookings — while service providers can list their offerings and manage client requests through a dedicated dashboard.
 
 ## Tech Stack
 
@@ -34,7 +34,7 @@ QuickBook Connect is a platform that bridges the gap between customers and local
 git clone <repository-url>
 
 # Navigate to the project directory
-cd quickbook-connect
+cd kaarigar
 
 # Install dependencies
 npm install
@@ -58,7 +58,7 @@ The app will be running at `http://localhost:8080`.
 ## Project Structure
 
 ```
-quickbook-connect/
+kaarigar/
 ├── public/               # Static assets
 ├── src/
 │   ├── components/       # Reusable UI components
